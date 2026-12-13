@@ -25,10 +25,10 @@ For a new application, use `phpurs-starter`. Current PHPurs applications can
 produce a bundle with:
 
 ```sh
-spago build --backend-args "--main Main --bundle-only --autoload-path vendor/autoload.php"
+spago fetch
+phpurs --main Main --bundle-only
 php output/Main/main.bundle.php
 ```
 
-Run those build commands in an application with a configured PHPurs backend and
-the TAST-enabled PureScript compiler. Composer dependencies remain external to
-current bundles.
+Composer dependencies remain external to generated bundles and are loaded
+automatically when `vendor/autoload.php` is present.
